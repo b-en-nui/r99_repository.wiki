@@ -1,3 +1,3 @@
 Sample screenshot:
 
-![](https://imgur.com/iug6U0U)
+![](https://i.imgur.com/iug6U0U.png)
